@@ -1,0 +1,1 @@
+# Therfamo Invoice Releases\n\nAuto-update releases for the Therfamo Invoice desktop app.
